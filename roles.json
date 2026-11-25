@@ -1,21 +1,21 @@
 {
   "roles": [
     {
-      "id": "1543066704626847873",
-      "name": "Full・Access",
-      "color": null,
-      "position": 28
-    },
-    {
       "id": "1543066704626847868",
       "name": "👑 • Fondateur",
       "color": "#460e5c",
-      "position": 27
+      "position": 28
     },
     {
       "id": "1556694858494640228",
       "name": "💎  • Co-Fondateur",
       "color": "#9231bb",
+      "position": 27
+    },
+    {
+      "id": "1543066704626847873",
+      "name": "Full・Access",
+      "color": null,
       "position": 26
     },
     {
