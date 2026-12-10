@@ -4,36 +4,30 @@
       "id": "1543066704626847868",
       "name": "👑 • Fondateur",
       "color": "#460e5c",
-      "position": 28
+      "position": 27
     },
     {
       "id": "1556694858494640228",
-      "name": "💎  • Co-Fondateur",
-      "color": "#9231bb",
-      "position": 27
+      "name": "💎  • Direction",
+      "color": "#ff0000",
+      "position": 26
     },
     {
       "id": "1543066704626847873",
       "name": "Full・Access",
       "color": null,
-      "position": 26
+      "position": 25
     },
     {
       "id": "1543066704626847867",
       "name": "⭐・Coordinateur",
-      "color": "#bd8fd1",
-      "position": 25
+      "color": "#f1c40f",
+      "position": 24
     },
     {
       "id": "1543066704379379776",
       "name": "・Contributeurs",
       "color": "#11806a",
-      "position": 24
-    },
-    {
-      "id": "1543066704555286619",
-      "name": "💻  • Développeur",
-      "color": "#145885",
       "position": 23
     },
     {
@@ -56,67 +50,67 @@
     },
     {
       "id": "1556697353849671770",
-      "name": "👮 • Responsable Staff",
+      "name": "🎓 • Responsable Staff",
       "color": "#e67e22",
       "position": 19
     },
     {
       "id": "1556697819761344533",
-      "name": "🎮  • Responsable RP",
+      "name": "🎓 • Responsable RP",
       "color": "#cc9b4b",
       "position": 18
     },
     {
       "id": "1543066704555286615",
-      "name": "🔱・Responsable Communauté",
+      "name": "🎓・Responsable Communication",
       "color": "#cfac74",
       "position": 17
-    },
-    {
-      "id": "1543066704555286611",
-      "name": "・Super Admin",
-      "color": "#da0000",
-      "position": 16
     },
     {
       "id": "1543066704555286610",
       "name": "🛡️  • Administrateur",
       "color": "#0a5528",
-      "position": 15
+      "position": 16
     },
     {
       "id": "1543071657361416292",
       "name": "Lead Modération",
       "color": "#0028da",
-      "position": 14
+      "position": 15
     },
     {
       "id": "1556701692676935802",
       "name": "🎭・Lead MJ",
       "color": "#073118",
-      "position": 13
+      "position": 14
     },
     {
       "id": "1556702253530751067",
       "name": "🎨・Lead Animation",
       "color": "#9dd100",
+      "position": 13
+    },
+    {
+      "id": "1543066704555286619",
+      "name": "💻  • Développeur",
+      "color": "#e67e22",
       "position": 12
     },
     {
       "id": "1543066704425386013",
-      "name": "・Modérateurs",
+      "name": "🎲・Modérateurs",
       "color": "#2b538f",
       "position": 11
     },
     {
       "id": "1556703673235546172",
-      "name": "🎲・MJ",
+      "name": "🎲・GameMaster",
       "color": "#0f804b",
       "position": 10
     },
     {
       "id": "1543066704425386011",
-      "name": "🎉・Animateur",
+      "name": "🎲・Animateur",
       "color": "#00ff89",
       "position": 9
     },
